@@ -1,0 +1,11 @@
+Name:aizaz
+USN:4jn25is006
+semester:3rd
+section:a
+subject:GITLAB
+acadermicyear:2026-27
+department:ISE
+college:JNNCE
+place:shivamogga
+mobileNo:6360046817
+EmailId:aijazprince968@gmail.com
